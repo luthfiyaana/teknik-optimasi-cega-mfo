@@ -60,4 +60,10 @@ Waktu eksekusi total sekitar 5-7 menit.
   European Journal of Operational Research 64.
 
 ## Referensi
-[daftar pustaka singkat dari laporan]
+Ahmadizar, F., & Barzinpour, F. (2010). A hybrid algorithm to minimize makespan for the permutation flow shop scheduling problem. International Journal of Computational Intelligence Systems, 3(6), 853–861. https://doi.org/10.2991/ijcis.2010.3.6.15
+
+Amallynda, I., & Hutama, B. (2021). The Moth-Flame Optimization Algorithm for Flow Shop Scheduling Problem with Travel Time. Jurnal Teknik Industri, 22(2), 224–235. https://doi.org/10.22219/JTIUMM.Vol22.No2.224-235 
+
+Gogos, C. (2023). Solving the Distributed Permutation Flow-Shop Scheduling Problem Using Constrained Programming. Applied Sciences, 13(23), 12562. https://doi.org/10.3390/app132312562 
+
+Khatami, M., Salehipour, A., & Cheng, T. C. E. (2023). Flow-shop scheduling with exact delays to minimize makespan. Computers & Industrial Engineering, 183, 109456. https://doi.org/10.1016/j.cie.2023.109456
