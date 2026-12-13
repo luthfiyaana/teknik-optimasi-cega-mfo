@@ -1,0 +1,5 @@
+Metode,Konfigurasi,Terbaik,Rata-rata,Terburuk,% run mencapai terbaik,Waktu rata-rata (s)
+CEGA,"Parameter artikel 1 (N=6, rho=0.01)",6530.0,6576.83,6652.0,16.7,0.109
+CEGA,"Parameter disetel (N=100, rho=0.1)",6530.0,6530.0,6530.0,100.0,2.007
+MFO,"Parameter artikel 2 (N=50, T=50)",6530.0,6530.0,6530.0,100.0,1.69
+MFO,"Parameter disetel (N=100, T=100)",6530.0,6530.0,6530.0,100.0,6.673

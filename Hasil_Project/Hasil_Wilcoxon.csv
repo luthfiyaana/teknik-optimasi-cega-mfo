@@ -1,0 +1,5 @@
+Perbandingan,Variabel,Rata-rata CEGA,Rata-rata MFO,CEGA lebih baik (instans),MFO lebih baik (instans),Statistik W,p-value,Signifikan (p < 0.05)
+"Parameter bawaan artikel (CEGA N=6 vs MFO N=50, T=50)",Makespan terbaik,1298.4,1245.2,0,10,0.0,0.002,True
+"Parameter bawaan artikel (CEGA N=6 vs MFO N=50, T=50)",Makespan rata-rata run,1344.4,1260.7,0,10,0.0,0.002,True
+"Parameter disetel (CEGA N=100 vs MFO N=100, T=100)",Makespan terbaik,1237.5,1239.8,4,1,3.5,0.375,False
+"Parameter disetel (CEGA N=100 vs MFO N=100, T=100)",Makespan rata-rata run,1258.7,1256.4,4,6,19.0,0.4316,False
